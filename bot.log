@@ -1,0 +1,5 @@
+2026-02-17 15:45:03,649 - INFO - Attempting to login to Example Site
+2026-02-17 15:45:19,308 - WARNING - Timeout on attempt 1 for Example Site
+2026-02-17 15:45:34,944 - WARNING - Timeout on attempt 2 for Example Site
+2026-02-17 15:45:50,495 - WARNING - Timeout on attempt 3 for Example Site
+2026-02-17 15:45:56,073 - INFO - Browser closed

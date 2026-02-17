@@ -1,0 +1,21 @@
+{
+    "websites": [
+        {
+            "name": "Example Site",
+            "url": "https://www.manageengine.com/log-management/demo.html",
+            "username": "user@example.com",
+            "password": "password123",
+            "selectors": {
+                "username": "input[name='email']",
+                "password": "input[name='password']",
+                "submit": "button[type='submit']",
+                "success": ".dashboard"
+            }
+        }
+    ],
+    "settings": {
+        "headless": false,
+        "timeout": 10,
+        "retry_attempts": 3
+    }
+}
